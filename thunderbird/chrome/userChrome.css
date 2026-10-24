@@ -1,0 +1,262 @@
+:host,
+:root {
+  --ef-bg_dim: #1E2326;
+  --ef-bg0: #272E33;
+  --ef-bg1: #2E383C;
+  --ef-bg2: #374145;
+  --ef-bg3: #414B50;
+  --ef-bg4: #495156;
+  --ef-bg5: #4f5b58;
+
+  --ef-red: #E67E80;
+  --ef-orange: #E69875;
+  --ef-yellow: #DBBC7F;
+  --ef-green: #A7C080;
+  --ef-blue: #7FBBB3;
+  --ef-aqua: #83c092;
+  --ef-purple: #d699b6;
+
+  --ef-fg: #D3C6AA;
+  --ef-gray0: #7a8478;
+  --ef-gray1: #859289;
+  --ef-gray2: #9da9a0;
+
+  --color-white: var(--ef-fg) !important;
+  --color-black: var(--ef-bg0) !important;
+
+  --color-red-10: var(--ef-red) !important;
+  --color-red-20: var(--ef-red) !important;
+  --color-red-30: var(--ef-red) !important;
+  --color-red-40: var(--ef-red) !important;
+  --color-red-50: var(--ef-red) !important;
+  --color-red-60: var(--ef-red) !important;
+  --color-red-70: var(--ef-red) !important;
+  --color-red-80: var(--ef-red) !important;
+  --color-red-90: var(--ef-red) !important;
+
+  --color-orange-10: var(--ef-orange) !important;
+  --color-orange-20: var(--ef-orange) !important;
+  --color-orange-30: var(--ef-orange) !important;
+  --color-orange-40: var(--ef-orange) !important;
+  --color-orange-50: var(--ef-orange) !important;
+  --color-orange-60: var(--ef-orange) !important;
+  --color-orange-70: var(--ef-orange) !important;
+  --color-orange-80: var(--ef-orange) !important;
+  --color-orange-90: var(--ef-orange) !important;
+
+  --color-yellow-10: var(--ef-yellow) !important;
+  --color-yellow-20: var(--ef-yellow) !important;
+  --color-yellow-30: var(--ef-yellow) !important;
+  --color-yellow-40: var(--ef-yellow) !important;
+  --color-yellow-50: var(--ef-yellow) !important;
+  --color-yellow-60: var(--ef-yellow) !important;
+  --color-yellow-70: var(--ef-yellow) !important;
+  --color-yellow-80: var(--ef-yellow) !important;
+  --color-yellow-90: var(--ef-yellow) !important;
+
+  --color-green-10: var(--ef-green) !important;
+  --color-green-20: var(--ef-green) !important;
+  --color-green-30: var(--ef-green) !important;
+  --color-green-40: var(--ef-green) !important;
+  --color-green-50: var(--ef-green) !important;
+  --color-green-60: var(--ef-green) !important;
+  --color-green-70: var(--ef-green) !important;
+  --color-green-80: var(--ef-green) !important;
+  --color-green-90: var(--ef-green) !important;
+
+  --color-teal-10: var(--ef-cyan) !important;
+  --color-teal-20: var(--ef-cyan) !important;
+  --color-teal-30: var(--ef-cyan) !important;
+  --color-teal-40: var(--ef-cyan) !important;
+  --color-teal-50: var(--ef-cyan) !important;
+  --color-teal-60: var(--ef-cyan) !important;
+  --color-teal-70: var(--ef-cyan) !important;
+  --color-teal-80: var(--ef-cyan) !important;
+  --color-teal-90: var(--ef-cyan) !important;
+
+  --color-blue-10: var(--ef-blue) !important;
+  --color-blue-20: var(--ef-blue) !important;
+  --color-blue-30: var(--ef-blue) !important;
+  --color-blue-40: var(--ef-blue) !important;
+  --color-blue-50: var(--ef-blue) !important;
+  --color-blue-60: var(--ef-blue) !important;
+  --color-blue-70: var(--ef-blue) !important;
+  --color-blue-80: var(--ef-blue) !important;
+  --color-blue-90: var(--ef-blue) !important;
+
+  --color-purple-10: var(--ef-purple) !important;
+  --color-purple-20: var(--ef-purple) !important;
+  --color-purple-30: var(--ef-purple) !important;
+  --color-purple-40: var(--ef-purple) !important;
+  --color-purple-50: var(--ef-purple) !important;
+  --color-purple-60: var(--ef-purple) !important;
+  --color-purple-70: var(--ef-purple) !important;
+  --color-purple-80: var(--ef-purple) !important;
+  --color-purple-90: var(--ef-purple) !important;
+
+  --color-magenta-10: var(--ef-purple) !important;
+  --color-magenta-20: var(--ef-purple) !important;
+  --color-magenta-30: var(--ef-purple) !important;
+  --color-magenta-40: var(--ef-purple) !important;
+  --color-magenta-50: var(--ef-purple) !important;
+  --color-magenta-60: var(--ef-purple) !important;
+  --color-magenta-70: var(--ef-purple) !important;
+  --color-magenta-80: var(--ef-purple) !important;
+  --color-magenta-90: var(--ef-purple) !important;
+
+  --color-gray-05: var(--ef-fg) !important;
+  --color-gray-10: var(--ef-fg) !important;
+  --color-gray-20: var(--ef-fg) !important;
+  --color-gray-30: var(--ef-gray2) !important;
+  --color-gray-40: var(--ef-gray0) !important;
+  --color-gray-50: var(--ef-bg3) !important;
+  --color-gray-60: var(--ef-bg2) !important;
+  --color-gray-70: var(--ef-bg1) !important;
+  --color-gray-80: var(--ef-bg0) !important;
+  --color-gray-90: var(--ef-bg_dim) !important;
+
+  --color-ink-10: var(--ef-fg) !important;
+  --color-ink-20: var(--ef-gray2) !important;
+  --color-ink-30: var(--ef-gray1) !important;
+  --color-ink-40: var(--ef-gray0) !important;
+  --color-ink-50: var(--ef-bg5) !important;
+  --color-ink-60: var(--ef-bg4) !important;
+  --color-ink-70: var(--ef-bg3) !important;
+  --color-ink-80: var(--ef-bg2) !important;
+  --color-ink-90: var(--ef-bg0) !important;
+
+  --color-neutral-base: var(--ef-bg_dim) !important;;
+  --color-neutral-subtle: var(--ef-bg0) !important;
+  --color-neutral-border: var(--ef-bg1) !important;
+  --color-neutral-border-intense: var(--ef-bg2) !important;
+  --color-neutral-lower: var(--ef-bg_dim) !important;
+  --color-neutral-200: var(--ef-bg4) !important;
+  --color-primary-soft: var(--ef-bg2) !important;
+  --color-primary-default: var(--ef-blue) !important;
+  --color-primary-hover: var(--ef-blue) !important;
+  --color-primary-pressed: var(--ef-blue) !important;
+  --color-secondary-soft: var(--ef-purple) !important;
+  --color-secondary-default: var(--ef-purple) !important;
+  --color-secondary-hover: var(--ef-purple) !important;
+  --color-secondary-pressed: var(--ef-purple) !important;
+  --color-success-soft: var(--ef-green) !important;
+  --color-success-default: var(--ef-green) !important;
+  --color-success-hover: var(--ef-green) !important;
+  --color-success-pressed: var(--ef-green) !important;
+  --color-warning-soft: var(--ef-yellow) !important;
+  --color-warning-default: var(--ef-yellow) !important;
+  --color-warning-hover: var(--ef-yellow) !important;
+  --color-warning-pressed: var(--ef-yellow) !important;
+  --color-danger-soft: var(--ef-red) !important;
+  --color-danger-default: var(--ef-red) !important;
+  --color-danger-hover: var(--ef-red) !important;
+  --color-danger-pressed: var(--ef-red) !important;
+  --color-text-base: var(--ef-fg) !important;
+  --color-text-secondary: var(--ef-fg) !important;
+  --color-text-muted: var(--ef-gray2) !important;
+  --color-text-highlight: var(--ef-blue) !important;
+  --color-text-warning: var(--ef-yellow) !important;
+  --color-text-critical: var(--ef-red) !important;
+  --color-text-success: var(--ef-green) !important;
+  --color-accent-teal: var(--ef-aqua) !important;
+  --color-accent-blue: var(--ef-blue) !important;
+  --color-accent-purple: var(--ef-purple) !important;
+  --color-accent-orange: var(--ef-orange) !important;
+  --color-accent-gray: var(--ef-gray2) !important;
+
+  --default: var(--ef-fg) !important;
+  --primary: var(--ef-blue) !important;
+
+  --color-surface-base-light: var(--ef-bg0) !important;
+  --color-surface-raised-light: var(--ef-bg0) !important;
+  --color-surface-subtle-light: var(--ef-bg0) !important;
+  --color-surface-deep-light: var(--ef-bg2) !important;
+  --color-surface-border-light: var(--ef-bg2) !important;
+  --color-surface-border-intense-light: var(--ef-bg3) !important;
+  --color-surface-lower-light: var(--ef-bg_dim) !important;
+  --color-primary-soft-light: var(--ef-blue) !important;
+  --color-primary-default-light: var(--ef-blue) !important;
+  --color-primary-hover-light: var(--ef-blue) !important;
+  --color-primary-pressed-light: var(--ef-blue) !important;
+  --color-secondary-soft-light: var(--ef-purple) !important;
+  --color-secondary-default-light: var(--ef-purple) !important;
+  --color-secondary-hover-light: var(--ef-purple) !important;
+  --color-secondary-pressed-light: var(--ef-purple) !important;
+  --color-success-soft-light: var(--ef-aqua) !important;
+  --color-success-default-light: var(--ef-aqua) !important;
+  --color-success-hover-light: var(--ef-aqua) !important;
+  --color-success-pressed-light: var(--ef-aqua) !important;
+  --color-warning-soft-light: var(--ef-yellow) !important;
+  --color-warning-default-light: var(--ef-yellow) !important;
+  --color-warning-hover-light: var(--ef-yellow) !important;
+  --color-warning-pressed-light: var(--ef-yellow) !important;
+  --color-critical-soft-light: var(--ef-red) !important;
+  --color-critical-hover-light: var(--ef-red) !important;
+  --color-critical-default-light: var(--ef-red) !important;
+  --color-critical-pressed-light: var(--ef-red) !important;
+  --color-text-base-light: var(--ef-fg) !important;
+  --color-text-secondary-light: var(--ef-fg) !important;
+  --color-text-muted-light: var(--ef-bg2) !important;
+  --color-text-brand-light: var(--ef-blue) !important;
+  --color-text-highlight-light: var(--ef-blue) !important;
+  --color-text-warning-light: var(--ef-yellow) !important;
+  --color-text-critical-light: var(--ef-red) !important;
+  --color-text-success-light: var(--ef-green) !important;
+  --color-accent-teal-light: var(--ef-aqua) !important;
+  --color-accent-blue-light: var(--ef-blue) !important;
+  --color-accent-purple-light: var(--ef-purple) !important;;
+  --color-accent-orange-light: var(--ef-orange) !important;
+  --color-accent-pink-light: var(--ef-purple) !important;
+  --color-accent-ink-light: var(--ef-gray2) !important;
+
+  --color-surface-base-dark: var(--ef-bg0) !important;
+  --color-surface-raised-dark: var(--ef-bg0) !important;
+  --color-surface-subtle-dark: var(--ef-bg0) !important;
+  --color-surface-deep-dark: var(--ef-bg2) !important;
+  --color-surface-border-dark: var(--ef-bg2) !important;
+  --color-surface-border-intense-dark: var(--ef-bg3) !important;
+  --color-surface-lower-dark: var(--ef-bg_dim) !important;
+  --color-primary-soft-dark: var(--ef-blue) !important;
+  --color-primary-default-dark: var(--ef-blue) !important;
+  --color-primary-hover-dark: var(--ef-blue) !important;
+  --color-primary-pressed-dark: var(--ef-blue) !important;
+  --color-secondary-soft-dark: var(--ef-purple) !important;
+  --color-secondary-default-dark: var(--ef-purple) !important;
+  --color-secondary-hover-dark: var(--ef-purple) !important;
+  --color-secondary-pressed-dark: var(--ef-purple) !important;
+  --color-success-soft-dark: var(--ef-aqua) !important;
+  --color-success-default-dark: var(--ef-aqua) !important;
+  --color-success-hover-dark: var(--ef-aqua) !important;
+  --color-success-pressed-dark: var(--ef-aqua) !important;
+  --color-warning-soft-dark: var(--ef-yellow) !important;
+  --color-warning-default-dark: var(--ef-yellow) !important;
+  --color-warning-hover-dark: var(--ef-yellow) !important;
+  --color-warning-pressed-dark: var(--ef-yellow) !important;
+  --color-critical-soft-dark: var(--ef-red) !important;
+  --color-critical-hover-dark: var(--ef-red) !important;
+  --color-critical-default-dark: var(--ef-red) !important;
+  --color-critical-pressed-dark: var(--ef-red) !important;
+  --color-text-base-dark: var(--ef-fg) !important;
+  --color-text-secondary-dark: var(--ef-fg) !important;
+  --color-text-muted-dark: var(--ef-bg2) !important;
+  --color-text-brand-dark: var(--ef-blue) !important;
+  --color-text-highlight-dark: var(--ef-blue) !important;
+  --color-text-warning-dark: var(--ef-yellow) !important;
+  --color-text-critical-dark: var(--ef-red) !important;
+  --color-text-success-dark: var(--ef-green) !important;
+  --color-accent-teal-dark: var(--ef-aqua) !important;
+  --color-accent-blue-dark: var(--ef-blue) !important;
+  --color-accent-purple-dark: var(--ef-purple) !important;;
+  --color-accent-orange-dark: var(--ef-orange) !important;
+  --color-accent-pink-dark: var(--ef-purple) !important;
+  --color-accent-ink-dark: var(--ef-gray2) !important;
+}
+
+arrowscrollbox,
+menu,
+menupopup,
+menuitem,
+panel,
+.menupopup-arrowscrollbox {
+  --panel-border-radius: 0 !important;
+}
