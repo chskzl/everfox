@@ -1,5 +1,6 @@
 # everfox
 Everforest inspired userChrome for Firefox/Thunderbird
+![demo](https://raw.githubusercontent.com/chskzl/everfox/refs/heads/main/demo.png "demo")
 
 ### Features
 - everforest palette
